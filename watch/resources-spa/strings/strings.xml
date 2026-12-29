@@ -1,0 +1,32 @@
+<strings>
+    <string id="Lang" scope="background">es</string>
+    <string id="Done">Hecho</string>
+    <string id="DoneOf">Hecho $1$/$2$</string>
+    <string id="AlreadyDone">Ya está hecho</string>
+    <string id="QueueFull">Cola llena</string>
+    <string id="NothingToUndo">Nada que deshacer</string>
+    <string id="Undone">Deshecho</string>
+    <string id="Saved">Guardado</string>
+    <string id="SaveHint">START guarda</string>
+    <string id="SaveHintTouch">Toca y guarda</string>
+    <string id="TaskDone">$1$/$2$ hecho</string>
+    <string id="Log">Anotar</string>
+    <string id="UndoLast">Deshacer último</string>
+    <string id="Today">Hoy $1$/$2$</string>
+    <string id="Waiting">$1$ en espera</string>
+    <string id="ErrorWaiting">$1$ ($2$)</string>
+    <string id="ErrorCode">Error $1$</string>
+    <string id="ErrorHelp">Revisa la dirección del servidor y la conexión.</string>
+    <string id="WrongKey">Clave incorrecta</string>
+    <string id="WrongKeyText">Revisa la clave en los ajustes de la app en el teléfono.</string>
+    <string id="NoPhone">Sin teléfono</string>
+    <string id="NoPhoneText">Conecta el teléfono para cargar la lista.</string>
+    <string id="Loading">Cargando la lista…</string>
+    <string id="SetupTitle">Configurar</string>
+    <string id="SetupText">En el teléfono, abre Connect IQ, elige Lognicheck y luego Ajustes.</string>
+    <string id="GlanceSetup" scope="glance">Configura en el móvil</string>
+    <string id="UrlTitle" scope="settings">Dirección del servidor</string>
+    <string id="KeyTitle" scope="settings">Clave</string>
+    <string id="KeyPrompt" scope="settings">El API_TOKEN que elegiste al configurar el servidor</string>
+    <string id="Version">Versión $1$</string>
+</strings>

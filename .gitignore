@@ -1,0 +1,22 @@
+# Keys and settings of your own server
+.dev.vars*
+!.dev.vars.example
+.env*
+wrangler.local.toml
+config/
+
+# Garmin signing keys
+*.der
+*.pem
+
+# Builds
+bin/
+*.prg
+*.iq
+
+# Local files
+node_modules/
+.wrangler/
+*.sqlite*
+*.log
+.DS_Store

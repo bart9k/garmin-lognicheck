@@ -1,0 +1,32 @@
+<strings>
+    <string id="Lang" scope="background">de</string>
+    <string id="Done">Erledigt</string>
+    <string id="DoneOf">Erledigt $1$/$2$</string>
+    <string id="AlreadyDone">Schon erledigt</string>
+    <string id="QueueFull">Speicher voll</string>
+    <string id="NothingToUndo">Nichts rückgängig</string>
+    <string id="Undone">Rückgängig</string>
+    <string id="Saved">Gespeichert</string>
+    <string id="SaveHint">START speichert</string>
+    <string id="SaveHintTouch">Tippen speichert</string>
+    <string id="TaskDone">$1$/$2$ erledigt</string>
+    <string id="Log">Eintragen</string>
+    <string id="UndoLast">Letztes rückgängig</string>
+    <string id="Today">Heute $1$/$2$</string>
+    <string id="Waiting">$1$ wartend</string>
+    <string id="ErrorWaiting">$1$ ($2$)</string>
+    <string id="ErrorCode">Fehler $1$</string>
+    <string id="ErrorHelp">Prüfe die Serveradresse und die Verbindung.</string>
+    <string id="WrongKey">Falscher Schlüssel</string>
+    <string id="WrongKeyText">Prüfe den Schlüssel in den App-Einstellungen am Handy.</string>
+    <string id="NoPhone">Kein Handy</string>
+    <string id="NoPhoneText">Verbinde dein Handy, um die Liste zu laden.</string>
+    <string id="Loading">Liste wird geladen…</string>
+    <string id="SetupTitle">Server einrichten</string>
+    <string id="SetupText">Öffne am Handy Connect IQ, wähle Lognicheck und dann Einstellungen.</string>
+    <string id="GlanceSetup" scope="glance">Am Handy einrichten</string>
+    <string id="UrlTitle" scope="settings">Serveradresse</string>
+    <string id="KeyTitle" scope="settings">Schlüssel</string>
+    <string id="KeyPrompt" scope="settings">Der API_TOKEN, den du beim Einrichten des Servers gewählt hast</string>
+    <string id="Version">Version $1$</string>
+</strings>

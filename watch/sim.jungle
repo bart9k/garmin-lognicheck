@@ -1,0 +1,4 @@
+# Simulátor: místní server, automatický průchod a testy logiky.
+project.manifest = manifest-sim.xml
+base.sourcePath = source;sim
+base.resourcePath = resources;sim/resources

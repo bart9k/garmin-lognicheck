@@ -1,0 +1,4 @@
+<properties>
+    <property id="serverUrl" type="string">http://127.0.0.1:8799</property>
+    <property id="serverKey" type="string">test-key-0123456789</property>
+</properties>

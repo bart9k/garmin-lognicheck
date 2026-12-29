@@ -1,0 +1,5 @@
+# Zkušební verze pro obchod: stejná aplikace pod jiným ID, vidí ji jen vývojář.
+project.manifest = manifest-beta.xml
+base.sourcePath = source
+base.resourcePath = resources;resources-app
+base.excludeAnnotations = test

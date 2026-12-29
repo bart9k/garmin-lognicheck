@@ -1,0 +1,32 @@
+<strings>
+    <string id="Lang" scope="background">cs</string>
+    <string id="Done">Splněno</string>
+    <string id="DoneOf">Splněno $1$/$2$</string>
+    <string id="AlreadyDone">Už splněno</string>
+    <string id="QueueFull">Fronta je plná</string>
+    <string id="NothingToUndo">Není co vrátit</string>
+    <string id="Undone">Vráceno</string>
+    <string id="Saved">Uloženo</string>
+    <string id="SaveHint">START uloží</string>
+    <string id="SaveHintTouch">Klepnutí uloží</string>
+    <string id="TaskDone">$1$/$2$ hotovo</string>
+    <string id="Log">Zapsat</string>
+    <string id="UndoLast">Vrátit poslední</string>
+    <string id="Today">Dnes $1$/$2$</string>
+    <string id="Waiting">Čeká $1$</string>
+    <string id="ErrorWaiting">$1$ ($2$)</string>
+    <string id="ErrorCode">Chyba $1$</string>
+    <string id="ErrorHelp">Zkontroluj adresu serveru a připojení.</string>
+    <string id="WrongKey">Špatný klíč</string>
+    <string id="WrongKeyText">Zkontroluj klíč v nastavení aplikace v telefonu.</string>
+    <string id="NoPhone">Bez telefonu</string>
+    <string id="NoPhoneText">Připoj telefon, ať se načte seznam.</string>
+    <string id="Loading">Načítám seznam…</string>
+    <string id="SetupTitle">Nastav server</string>
+    <string id="SetupText">V telefonu otevři Connect IQ, vyber Lognicheck a pak nastavení.</string>
+    <string id="GlanceSetup" scope="glance">Nastav v telefonu</string>
+    <string id="UrlTitle" scope="settings">Adresa serveru</string>
+    <string id="KeyTitle" scope="settings">Klíč</string>
+    <string id="KeyPrompt" scope="settings">API_TOKEN, který sis zvolil při nastavení serveru</string>
+    <string id="Version">Verze $1$</string>
+</strings>

@@ -1,0 +1,32 @@
+<strings>
+    <string id="Lang" scope="background">fr</string>
+    <string id="Done">Fait</string>
+    <string id="DoneOf">Fait $1$/$2$</string>
+    <string id="AlreadyDone">Déjà fait</string>
+    <string id="QueueFull">File pleine</string>
+    <string id="NothingToUndo">Rien à annuler</string>
+    <string id="Undone">Annulé</string>
+    <string id="Saved">Enregistré</string>
+    <string id="SaveHint">START valide</string>
+    <string id="SaveHintTouch">Touchez : valider</string>
+    <string id="TaskDone">$1$/$2$ fait</string>
+    <string id="Log">Noter</string>
+    <string id="UndoLast">Annuler le dernier</string>
+    <string id="Today">Jour $1$/$2$</string>
+    <string id="Waiting">$1$ en attente</string>
+    <string id="ErrorWaiting">$1$ ($2$)</string>
+    <string id="ErrorCode">Erreur $1$</string>
+    <string id="ErrorHelp">Vérifiez l’adresse du serveur et la connexion.</string>
+    <string id="WrongKey">Clé incorrecte</string>
+    <string id="WrongKeyText">Vérifiez la clé dans les réglages de l’app sur le téléphone.</string>
+    <string id="NoPhone">Pas de téléphone</string>
+    <string id="NoPhoneText">Connectez le téléphone pour charger la liste.</string>
+    <string id="Loading">Chargement de la liste…</string>
+    <string id="SetupTitle">Configurer</string>
+    <string id="SetupText">Sur le téléphone : Connect IQ, Lognicheck, puis Réglages.</string>
+    <string id="GlanceSetup" scope="glance">À régler sur le tél.</string>
+    <string id="UrlTitle" scope="settings">Adresse du serveur</string>
+    <string id="KeyTitle" scope="settings">Clé</string>
+    <string id="KeyPrompt" scope="settings">Le API_TOKEN choisi lors de la configuration du serveur</string>
+    <string id="Version">Version $1$</string>
+</strings>

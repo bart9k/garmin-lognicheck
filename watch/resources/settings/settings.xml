@@ -1,0 +1,8 @@
+<settings>
+    <setting propertyKey="@Properties.serverUrl" title="@Strings.UrlTitle" prompt="@Strings.UrlPrompt">
+        <settingConfig type="url" required="true"/>
+    </setting>
+    <setting propertyKey="@Properties.serverKey" title="@Strings.KeyTitle" prompt="@Strings.KeyPrompt">
+        <settingConfig type="password" required="true"/>
+    </setting>
+</settings>

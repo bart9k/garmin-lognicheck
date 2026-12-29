@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS events (
+  seq INTEGER PRIMARY KEY AUTOINCREMENT,
+  id TEXT NOT NULL UNIQUE,
+  at TEXT NOT NULL,
+  text TEXT,
+  created TEXT NOT NULL DEFAULT (datetime('now'))
+);

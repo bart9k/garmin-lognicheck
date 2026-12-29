@@ -1,0 +1,36 @@
+<strings>
+    <string id="AppName" scope="glance" translatable="false">Lognicheck</string>
+    <string id="Lang" scope="background">en</string>
+    <string id="Done">Done</string>
+    <string id="DoneOf">Done $1$/$2$</string>
+    <string id="AlreadyDone">Already done</string>
+    <string id="QueueFull">Queue is full</string>
+    <string id="NothingToUndo">Nothing to undo</string>
+    <string id="Undone">Undone</string>
+    <string id="Saved">Saved</string>
+    <string id="SaveHint">START saves</string>
+    <string id="SaveHintTouch">Tap saves</string>
+    <string id="TaskDone">$1$/$2$ done</string>
+    <string id="Log">Log</string>
+    <string id="UndoLast">Undo last</string>
+    <string id="Today">Today $1$/$2$</string>
+    <string id="Waiting">$1$ waiting</string>
+    <string id="ErrorWaiting">$1$ ($2$)</string>
+    <string id="ErrorCode">Error $1$</string>
+    <string id="ErrorHelp">Check the server address and your connection.</string>
+    <string id="WrongKey">Wrong key</string>
+    <string id="WrongKeyText">Check the key in the app settings on your phone.</string>
+    <string id="NoPhone">No phone</string>
+    <string id="NoPhoneText">Connect your phone to load your list.</string>
+    <string id="Loading">Loading your list…</string>
+    <string id="SetupTitle">Set up server</string>
+    <string id="SetupText">On your phone, open Connect IQ, choose Lognicheck and then Settings.</string>
+    <string id="GlanceSetup" scope="glance">Set up on phone</string>
+    <string id="UrlTitle" scope="settings">Server address</string>
+    <string id="UrlPrompt" scope="settings" translatable="false">https://….workers.dev</string>
+    <string id="KeyTitle" scope="settings">Key</string>
+    <string id="KeyPrompt" scope="settings">The API_TOKEN you chose when you set up the server</string>
+    <string id="AppVersion" translatable="false">1.0.2</string>
+    <string id="HelpUrl" translatable="false">bart9k.net</string>
+    <string id="Version">Version $1$</string>
+</strings>
