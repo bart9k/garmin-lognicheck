@@ -12,7 +12,7 @@
   "cloudflare": {
     "bindings": {
       "API_TOKEN": {
-        "description": "The key your watch and browser use. Make up a long random one, at least 16 characters, letters and digits only, for example with a password manager. **Save it**, Cloudflare will not show it again."
+        "description": "The key your watch and browser use. Make up a long random one, at least 16 characters, letters and digits only, for example with a password manager or `openssl rand -hex 16`. **Save it**, Cloudflare will not show it again."
       },
       "DB": {
         "description": "Stores your list and history. Keep the suggested name."
