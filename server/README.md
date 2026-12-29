@@ -15,7 +15,7 @@ You need a free [Cloudflare](https://dash.cloudflare.com/sign-up) account and a 
    - **API_TOKEN**: paste your key. The field is further down, below the database, so scroll the form.
    - **Protect with Cloudflare Access**: leave it off, otherwise the watch can't reach the server.
    - Leave everything else as it is and press **Deploy**. It takes a minute or two.
-3. **Open your server.** The address is in your project in the Cloudflare dashboard, on the **Domains** tab, something like `https://lognicheck.yourname.workers.dev`. Open it and enter your key. You should see a short sample list, change it to your own.
+3. **Open your server.** In the Cloudflare dashboard go to **Workers & Pages** and open your project. The address is on the **Overview** tab under **Domains and routes**, something like `lognicheck.yourname.workers.dev`. Copy it into your browser, even if the dashboard says *Disabled* next to it, that label can be out of date. If the page really doesn't open, turn on workers.dev on the project's **Domains** tab. Then enter your key. You should see a short sample list, change it to your own.
 4. **Set up the watch.** On your phone, open Connect IQ, choose Lognicheck, then Settings. Enter the same address and key.
 5. **Open Lognicheck on the watch** with the phone nearby. Your list appears.
 
