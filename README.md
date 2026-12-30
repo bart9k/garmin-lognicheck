@@ -8,7 +8,7 @@ Your entries go to a small server in your own Cloudflare account, not to the aut
 
 ## Get started
 1. **Set up your server.** It takes a few minutes and no programming: follow the [server guide](server/README.md), or let an AI assistant do it with the prompt in the guide.
-2. **Install Lognicheck** from the Connect IQ Store.
+2. **Install Lognicheck** from the [Connect IQ Store](https://apps.garmin.com/en-US/apps/5f0ad811-b931-4b35-9df7-e93ef3ae7b8e).
 3. **Enter the server address and your key** in the app settings on your phone: Connect IQ, Lognicheck, Settings.
 
 ## On the watch
